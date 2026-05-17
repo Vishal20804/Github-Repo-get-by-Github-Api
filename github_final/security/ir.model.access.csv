@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_github_repo,access.github.repo,model_github_repo,,1,1,1,1
+access_github_repo_fetch,access.github.repo.fetch,model_github_repo_fetch,,1,0,0,0
+access_github_fetch_wizard,access.github.fetch.wizard,model_github_fetch_wizard,,1,1,1,1
